@@ -1,0 +1,60 @@
+#LISTAS EN PYTHON
+#Las listas don datos que tiene como acarcteristicas ser mutables
+#Las listas son ordenadas
+#Ejemplo
+estudiantes=["Erik", "Zuleta", "Angie", "Karol", "Leonardo"]
+print(estudiantes)#Imprimir la lista
+print(len(estudiantes))#Imprimir la cantidad de datos
+print(estudiantes[2]) #Imprimir la pocision de la lsita
+estudiantes[2]="Lorena"#Modificar o mutar un dato de la lista
+print(estudiantes)#Imprimir la lista nuevamente    
+estudiantes.append("Mariana")#Append sirve para agregar un dato/objeto al final de la lista
+print(estudiantes)#Imprimir la lista nuevamente
+estudiantes.remove("Erik")#Remove sirve para eliminar un dato/objeto de la lista
+print(estudiantes)#Imprimir la lista nuevamente
+estudiantes.remove(estudiantes[3])#Eliminar un dato/objeto por su posicion en la lista
+print(estudiantes)#Imprimir la lista nuevamente
+del estudiantes[3]#Eliminar un dato/objeto por su posicion en la lista con DEL
+print(estudiantes)#Imprimir la lista nuevamente
+print("mostrar todas las frutas")
+for estudiantes in estudiantes:#Recorrer la lista con un ciclo FOR
+    print(" ", estudiantes)
+#==============================================================
+#======================TUPLAS==================================
+#==============================================================
+#Las tuplas son conrdenadas 
+#Las tuplas son inmutables
+#Las tuplas se definen con parentesis ()
+equipos=("America de Cali", "Millonarios", "Nacional", "Junior", "Santa Fe", "Tolima")
+print(equipos)
+print("el equipon es:", equipos[3])#Imprimir un dato de la tupla por su posicion
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
